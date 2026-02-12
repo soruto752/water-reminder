@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Water Intake Reminder</title>
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <div class="water-body">
+      <h1>Your Daily Water Goal</h1>
+      <p id="waterMessage">
+        you wiegh 67 kg Drink about 2.345 liters of water today! Stay hydrated!
+      </p>
+    </div>
+    .
+    <div class="button-div">
+      <button
+        style="background-color: green; color: white"
+        onclick="displaytext()"
+      >
+        Display text
+      </button>
+      <button style="background-color: red; color: white" onclick="hidetext()">
+        Hide text
+      </button>
+    </div>
+    . .
+    <script>
+      function displaytext() {
+        const mlperkg = 35;
+        let weight = 67(kg);
+        let Intake = weight * mlperkg;
+        const convert = 2345 / 1000;
+        let store = 2.345(l);
+        document.getElementById("waterMessage").innerHTML =
+          " you wiegh 67 kg Drink about 2.345 liters of water today! Stay hydrated!";
+      }
+      function hidetext() {
+        const mlperkg = 35;
+        let weight = 67(kg);
+        let Intake = weight * mlperkg;
+        const convert = 2345 / 1000;
+        let store = 2.345(l);
+        document.getElementById("waterMessage").innerHTML = "";
+      }
+    </script>
+    .
+  </body>
+</html>
