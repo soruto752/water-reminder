@@ -16,17 +16,20 @@
     <div class="button-div">
       <button
         style="background-color: green; color: white"
-        onclick="displaytext()"
+        onclick="showwatergoals()"
       >
         Display text
       </button>
-      <button style="background-color: red; color: white" onclick="hidetext()">
+      <button
+        style="background-color: red; color: white"
+        onclick="hidewatergoals()"
+      >
         Hide text
       </button>
     </div>
     . .
     <script>
-      function displaytext() {
+      function showwatergoals() {
         const mlperkg = 35;
         let weight = 67(kg);
         let Intake = weight * mlperkg;
@@ -35,7 +38,7 @@
         document.getElementById("waterMessage").innerHTML =
           " you wiegh 67 kg Drink about 2.345 liters of water today! Stay hydrated!";
       }
-      function hidetext() {
+      function hidewatergoals() {
         const mlperkg = 35;
         let weight = 67(kg);
         let Intake = weight * mlperkg;
