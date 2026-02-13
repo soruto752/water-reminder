@@ -8,11 +8,9 @@
   <body>
     <div class="water-body">
       <h1>Your Daily Water Goal</h1>
-      <p id="waterMessage">
-        you wiegh 67 kg Drink about 2.345 liters of water today! Stay hydrated!
-      </p>
+      <p id="waterMessage"></p>
     </div>
-    .
+
     <div class="button-div">
       <button
         style="background-color: green; color: white"
@@ -27,26 +25,17 @@
         Hide text
       </button>
     </div>
-    . .
     <script>
       function showwatergoals() {
-        const mlperkg = 35;
-        let weight = 67(kg);
-        let Intake = weight * mlperkg;
-        const convert = 2345 / 1000;
-        let store = 2.345(l);
-        document.getElementById("waterMessage").innerHTML =
-          " you wiegh 67 kg Drink about 2.345 liters of water today! Stay hydrated!";
+        const mlperkg = 35; //in ml
+        let weight = 81; // weight is kg
+        let intake = weight * mlperkg; // in ml
+        let milliters = intake / 1000; // in l answer
+        ` you wiegh ${weight} kg Drink about ${milliters} liters of water today! Stay hydrated!`;
       }
       function hidewatergoals() {
-        const mlperkg = 35;
-        let weight = 67(kg);
-        let Intake = weight * mlperkg;
-        const convert = 2345 / 1000;
-        let store = 2.345(l);
-        document.getElementById("waterMessage").innerHTML = "";
+        document.getElementById("waterMessage").innerHTML = ``;
       }
     </script>
-    .
   </body>
 </html>
