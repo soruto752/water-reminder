@@ -4,14 +4,19 @@
     <meta charset="UTF-8" />
     <title>Water Intake Reminder</title>
     <link rel="stylesheet" href="style/style.css" />
+    <link rel="stylesheet" href="./../assets"
   </head>
   <body>
+    <form>
+      <input type="number" id="weight-input" placeholder="Your Kg" />
+    </form>
     <div class="water-body">
-      <h1>Your Daily Water Goal</h1>
+      <h1 id="daily-water">Your Daily Water Goal</h1>
       <p id="waterMessage"></p>
     </div>
-
+    .
     <div class="button-div">
+      .
       <button
         style="background-color: green; color: white"
         onclick="showwatergoals()"
@@ -24,14 +29,21 @@
       >
         Hide text
       </button>
+      .
+    </div>
+    .
+    <div>
+      <img src="assets/image.png" />
+      <p>This Little child is taking enough water</p>
     </div>
     <script>
       function showwatergoals() {
         const mlperkg = 35; //in ml
-        let weight = 81; // weight is kg
+        let weight = document.getElementById("weight-input").value;
         let intake = weight * mlperkg; // in ml
-        let milliters = intake / 1000; // in l answer
-        ` you wiegh ${weight} kg Drink about ${milliters} liters of water today! Stay hydrated!`;
+        let litersValue = intake / 1000; // in l answer
+        let text = `you wiegh ${weight} kg Drink about ${litersValue} liters of water today! Stay hydrated!`;
+        document.getElementById("waterMessage").innerHTML = text;
       }
       function hidewatergoals() {
         document.getElementById("waterMessage").innerHTML = ``;
